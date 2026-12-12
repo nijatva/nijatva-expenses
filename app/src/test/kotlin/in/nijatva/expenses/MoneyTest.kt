@@ -1,7 +1,7 @@
-package in.nijatva.expenses
+package `in`.nijatva.expenses
 
-import in.nijatva.expenses.data.Expense
-import in.nijatva.expenses.ui.toPaise
+import `in`.nijatva.expenses.data.Expense
+import `in`.nijatva.expenses.ui.toPaise
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
