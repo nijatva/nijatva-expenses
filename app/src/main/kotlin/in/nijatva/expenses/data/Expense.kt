@@ -1,4 +1,4 @@
-package in.nijatva.expenses.data
+package `in`.nijatva.expenses.data
 
 /**
  * One spend. Amounts are stored in **paise** (integer), not rupees as a Double: 0.1 + 0.2 in
