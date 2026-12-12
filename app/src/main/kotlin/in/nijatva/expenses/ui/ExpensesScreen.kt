@@ -1,4 +1,4 @@
-package in.nijatva.expenses.ui
+package `in`.nijatva.expenses.ui
 
 import android.content.Intent
 import androidx.compose.foundation.layout.Arrangement
@@ -30,9 +30,9 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
-import in.nijatva.expenses.R
-import in.nijatva.expenses.data.Expense
-import in.nijatva.expenses.data.Expenses
+import `in`.nijatva.expenses.R
+import `in`.nijatva.expenses.data.Expense
+import `in`.nijatva.expenses.data.Expenses
 
 @Composable
 fun ExpensesScreen() {
